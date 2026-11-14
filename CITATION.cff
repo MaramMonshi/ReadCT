@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use ReadCT, please cite the associated journal article."
+title: "ReadCT"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/MaramMonshi/ReadCT"
+authors:
+  - family-names: "Monshi"
+    given-names: "Maram Mahmoud A."
+  - family-names: "Monshi"
+    given-names: "Fahad Mahmoud"
+preferred-citation:
+  type: article
+  title: "ReadCT: Parameter-Efficient 3D Chest CT Findings Generation using Low-Rank Adaptation"
+  authors:
+    - family-names: "Monshi"
+      given-names: "Maram Mahmoud A."
+    - family-names: "Monshi"
+      given-names: "Fahad Mahmoud"
+  journal: "Current Medical Imaging"
+  volume: 22
+  year: 2026
+  doi: "10.2174/0115734056498625261015050759"
+  url: "https://doi.org/10.2174/0115734056498625261015050759"
